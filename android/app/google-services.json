@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1062692736322",
+    "project_id": "dating-app-31bab",
+    "storage_bucket": "dating-app-31bab.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1062692736322:android:d1858498726324fc2d8cdb",
+        "android_client_info": {
+          "package_name": "com.example.dating_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDP4MqDjFhpIPJ5GQ6PAuDYgSoySns__xU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
